@@ -9,7 +9,7 @@ disableHugoGeneratorInject = true
 description = "A minimalist Hugo blog theme."
 author = "Ruoyu Zhong"
 dateFormat = "January 2, 2006"
-copyright = "Copyright &copy; 2022 &ndash; 2025 Ruoyu Zhong."
+copyright = "Copyright &copy; 2022 &ndash; 2027 Ruoyu Zhong."
 
 [languages]
 [languages.en]
